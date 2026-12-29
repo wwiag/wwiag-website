@@ -32,17 +32,6 @@
       "flyerAlt": "",
       "signupUrl": "",
       "signupLabel": ""
-    },
-    {
-      "date": "2027-01-03",
-      "title": "Next WWIAG Event",
-      "time": "7:00PM",
-      "place": "ICB Wayland",
-      "description": "This is a test event",
-      "flyer": "/images/events/2026-12-28-wwiaglogo.gif",
-      "flyerAlt": "Kervin Lecture",
-      "signupUrl": "https://wwiag-update-portal.vercel.app/edit",
-      "signupLabel": "Register Here"
     }
   ],
   "planningGroup": {
@@ -52,12 +41,6 @@
         "title": "",
         "first": "Rukhsana",
         "last": "Ahmed",
-        "honorary": false
-      },
-      {
-        "title": "",
-        "first": "Aijaz",
-        "last": "Baloch",
         "honorary": false
       },
       {
@@ -146,14 +129,14 @@
       },
       {
         "title": "",
-        "first": "Zachary",
-        "last": "Roe",
+        "first": "Shirley",
+        "last": "Small-Rougeau",
         "honorary": false
       },
       {
         "title": "",
-        "first": "Shirley",
-        "last": "Small-Rougeau",
+        "first": "Adam",
+        "last": "Toler",
         "honorary": false
       },
       {
