@@ -110,9 +110,12 @@ Quote marks (2026-12-09, after Taymour spotted “U.S. mail”): dropped the quo
 - The logo's wordmark is navy; the site's brand colour is the old site's maroon. Keep maroon, or move toward the logo's navy?
 - A sharper logo file (SVG or PDF) if they have one; the mark is traced from a soft PNG.
 - Is Dr. Asif Razvi on the June 2025 flyer the Planning Group's Asif Razvi (the flyer spells it Ravsi)?
-- Going live: wwiag.org has served this site from Vercel since 2026-12-25. Hosting is moving to the group's own Vercel and GitHub accounts (`wwiag`). www.wwiag.org is built from the group's private repo `wwiag/wwiag-website` (confirmed 2026-12-30), not the fork `wwiag/wwiag-website-new`. Still to do: get the 2026-12-26 and 2026-12-27 fixes into that repo, and restore the domain's email records if anyone uses an @wwiag.org address (they were lost when the nameservers moved from Hostinger to GoDaddy).
+- Going live: wwiag.org has served this site from Vercel since 2026-12-25. Hosting is moving to the group's own Vercel and GitHub accounts (`wwiag`). www.wwiag.org is built from the group's repo `wwiag/wwiag-website` (confirmed 2026-12-30), not the fork `wwiag/wwiag-website-new`. Still to do: restore the domain's email records if anyone uses an @wwiag.org address (they were lost when the nameservers moved from Hostinger to GoDaddy).
 
 ## Log
+
+### 2026-12-31
+- Vercel refused to build the 2026-12-30 push: on its free plan, a private repository only gets built when the commit comes from the account's owner. `wwiag/wwiag-website` was made public so changes pushed from this Mac can go live. No passwords or keys were found in it or its history before that.
 
 ### 2026-12-30
 - **The repo behind www.wwiag.org is `wwiag/wwiag-website`** (private; he named it). Checked: its `content.json` is identical to the live one and its uploaded flyer opens on the live site. It is not a fork: it began 2026-12-25 as a one-commit copy of our 46a4e59, so it shares no history with this folder and Sync fork can't reach it. The 2026-12-27 entry below names the wrong repo.
